@@ -1,0 +1,94 @@
+{
+  "service": {
+    "name": "AIAgentService",
+    "version": "2025-01-14",
+    "operations": [
+      "// Core AI Operations\n        ProcessRequest",
+      "GenerateCode",
+      "ExecuteCode",
+      "TransformData",
+      "// Customization Operations\n        CreatePrompt",
+      "GetPrompt",
+      "UpdatePrompt",
+      "DeletePrompt",
+      "ListPrompts",
+      "CreateFormatter",
+      "GetFormatter",
+      "UpdateFormatter",
+      "DeleteFormatter",
+      "ListFormatters",
+      "// MCP Operations\n        RegisterMCPServer",
+      "GetMCPServer",
+      "UpdateMCPServer",
+      "DeleteMCPServer",
+      "ListMCPServers",
+      "ExecuteMCPTool",
+      "GetMCPResource",
+      "// System Operations\n        HealthCheck",
+      "GetServiceInfo"
+    ]
+  },
+  "operations": [
+    {
+      "name": "GenerateCode",
+      "httpMethod": "POST",
+      "uri": "/api/v1/code/generate",
+      "mockFile": "GenerateCode.json"
+    },
+    {
+      "name": "ExecuteCode",
+      "httpMethod": "POST",
+      "uri": "/api/v1/code/execute",
+      "mockFile": "ExecuteCode.json"
+    },
+    {
+      "name": "TransformData",
+      "httpMethod": "POST",
+      "uri": "/api/v1/transform",
+      "mockFile": "TransformData.json"
+    },
+    {
+      "name": "CreatePrompt",
+      "httpMethod": "POST",
+      "uri": "/api/v1/prompts",
+      "mockFile": "CreatePrompt.json"
+    },
+    {
+      "name": "GetPrompt",
+      "httpMethod": "GET",
+      "uri": "/api/v1/prompts/{id}",
+      "mockFile": "GetPrompt.json"
+    },
+    {
+      "name": "UpdatePrompt",
+      "httpMethod": "PUT",
+      "uri": "/api/v1/prompts/{id}",
+      "mockFile": "UpdatePrompt.json"
+    },
+    {
+      "name": "DeletePrompt",
+      "httpMethod": "DELETE",
+      "uri": "/api/v1/prompts/{id}",
+      "mockFile": "DeletePrompt.json"
+    },
+    {
+      "name": "ListPrompts",
+      "httpMethod": "GET",
+      "uri": "/api/v1/prompts",
+      "mockFile": "ListPrompts.json"
+    },
+    {
+      "name": "HealthCheck",
+      "httpMethod": "GET",
+      "uri": "/health",
+      "mockFile": "HealthCheck.json"
+    },
+    {
+      "name": "GetServiceInfo",
+      "httpMethod": "GET",
+      "uri": "/info",
+      "mockFile": "GetServiceInfo.json"
+    }
+  ],
+  "generatedAt": "2026-01-16T01:14:54.572Z"
+}
